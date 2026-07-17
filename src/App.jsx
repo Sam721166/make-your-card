@@ -9,7 +9,7 @@ function App() {
     <>
       <Input />
       <div className="footer">
-        <p>mady by sam | © {new Date().getFullYear()} All rights reserved.</p>
+        <p>made by sam | © {new Date().getFullYear()} All rights reserved.</p>
       </div>
       
     </>
